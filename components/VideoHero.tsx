@@ -6,7 +6,6 @@ import { Play, RotateCcw, Satellite } from "lucide-react";
 export default function VideoHero() {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [isPlaying, setIsPlaying] = useState(true);
-  const [hasEnded, setHasEnded] = useState(false);
   const [missing, setMissing] = useState(false);
 
   useEffect(() => {
@@ -24,7 +23,6 @@ export default function VideoHero() {
     if (video.paused) {
       video.play();
       setIsPlaying(true);
-      setHasEnded(false);
     } else {
       video.pause();
       setIsPlaying(false);
@@ -37,7 +35,6 @@ export default function VideoHero() {
     video.currentTime = 0;
     video.play();
     setIsPlaying(true);
-    setHasEnded(false);
   };
 
   return (
@@ -70,13 +67,11 @@ export default function VideoHero() {
             poster="/videos/google-earth-poster.webp"
             autoPlay
             muted
-            loop
             playsInline
             controls={false}
             preload="auto"
             aria-label="Satellite zoom-in flyover for phone number intelligence"
             onEnded={() => {
-              setHasEnded(true);
               setIsPlaying(false);
             }}
             onError={() => setMissing(true)}
