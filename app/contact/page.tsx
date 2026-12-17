@@ -1,10 +1,11 @@
-import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Contact",
-  description: "Contact PhoneLocating.",
-};
+  description: "Contact PhoneLocating with questions about phone number reports, payments, or support.",
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

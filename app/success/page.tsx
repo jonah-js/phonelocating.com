@@ -1,11 +1,13 @@
-import type { Metadata } from "next";
 import { Suspense } from "react";
 import SuccessClient from "@/components/SuccessClient";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Payment successful",
-  description: "The PhoneLocating report was unlocked.",
-};
+export const metadata = createPageMetadata({
+  title: "Payment Successful",
+  description: "Your PhoneLocating checkout is complete.",
+  path: "/success",
+  noIndex: true,
+});
 
 export default function SuccessPage() {
   return (

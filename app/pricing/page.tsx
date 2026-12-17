@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Check, Lock, ShieldCheck, Sparkles } from "lucide-react";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Pricing & Plans",
-  description: "Transparent one-time pricing for full 2M phone intelligence reports.",
-};
+export const metadata = createPageMetadata({
+  title: "Pricing",
+  description: "Compare PhoneLocating's free phone number preview with the one-time report price and included features.",
+  path: "/pricing",
+});
 
 const freeFeatures = [
   "Carrier & connection line type lookup",

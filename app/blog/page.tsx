@@ -1,19 +1,14 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, Calendar, Clock, Search, ShieldCheck, Sparkles, User } from "lucide-react";
 import { getAllArticles } from "@/lib/articles";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Articles & Research | PhoneLocating",
+export const metadata = createPageMetadata({
+  title: "Phone Number Guides and Research",
   description:
-    "Explore in-depth technical guides, anti-scam tutorials, satellite geolocation research, and telecom intelligence insights from PhoneLocating.",
-  openGraph: {
-    title: "Articles & Research | PhoneLocating",
-    description:
-      "Explore technical guides, anti-scam tutorials, and satellite triangulation research from PhoneLocating.",
-    type: "website",
-  },
-};
+    "Read guides about international phone number formats, caller ID spoofing, carrier information, and phone privacy.",
+  path: "/blog",
+});
 
 export default function BlogIndexPage() {
   const articles = getAllArticles();

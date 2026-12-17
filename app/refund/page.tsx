@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, HelpCircle, ShieldCheck } from "lucide-react";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Refund Policy | PhoneLocating",
-  description: "Official Refund Policy for PhoneLocating digital phone intelligence and satellite reports.",
-};
+export const metadata = createPageMetadata({
+  title: "Refund Policy",
+  description: "Review the terms and process for requesting a refund for a PhoneLocating purchase.",
+  path: "/refund",
+});
 
 export default function RefundPage() {
   return (

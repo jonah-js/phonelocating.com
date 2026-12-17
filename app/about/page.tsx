@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { createPageMetadata } from "@/lib/seo";
 import {
   ArrowLeft,
   ArrowRight,
@@ -12,11 +12,12 @@ import {
   Zap,
 } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "About Us | PhoneLocating",
+export const metadata = createPageMetadata({
+  title: "About Us",
   description:
-    "Learn about PhoneLocating's mission, high-precision satellite telemetry, and transparent one-time pricing.",
-};
+    "Learn about PhoneLocating, our phone number lookup tools, the information they estimate, and their limitations.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

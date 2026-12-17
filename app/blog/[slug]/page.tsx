@@ -17,6 +17,7 @@ import {
   User,
 } from "lucide-react";
 import { getAllArticles, getArticleBySlug } from "@/lib/articles";
+import { SITE_URL, createPageMetadata } from "@/lib/seo";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -39,23 +40,22 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const appUrl = process.env.NEXT_PUBLIC_APP_URL || "https://phonelocating.com";
-  const canonicalUrl = `${appUrl}/blog/${article.slug}`;
+  const canonicalPath = `/blog/${article.slug}`;
 
   return {
-    title: `${article.metaTitle} | PhoneLocating`,
-    description: article.description,
-    keywords: article.keywords,
-    alternates: {
-      canonical: canonicalUrl,
-    },
+    ...createPageMetadata({
+      title: article.metaTitle,
+      description: article.description,
+      path: canonicalPath,
+    }),
     openGraph: {
       title: article.title,
       description: article.description,
       type: "article",
       publishedTime: article.publishDate,
       authors: [article.author.name],
-      url: canonicalUrl,
+      url: canonicalPath,
+      siteName: "PhoneLocating",
     },
     twitter: {
       card: "summary_large_image",
@@ -73,8 +73,6 @@ export default async function BlogPostPage({ params }: PageProps) {
     notFound();
   }
 
-  const appUrl = process.env.NEXT_PUBLIC_APP_URL || "https://phonelocating.com";
-
   // Google JSON-LD Article Schema
   const articleSchema = {
     "@context": "https://schema.org",
@@ -90,15 +88,15 @@ export default async function BlogPostPage({ params }: PageProps) {
     publisher: {
       "@type": "Organization",
       name: "PhoneLocating",
-      url: appUrl,
+      url: SITE_URL,
       logo: {
         "@type": "ImageObject",
-        url: `${appUrl}/icon.png`,
+        url: `${SITE_URL}/icon.svg`,
       },
     },
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `${appUrl}/blog/${article.slug}`,
+      "@id": `${SITE_URL}/blog/${article.slug}`,
     },
     keywords: article.keywords.join(", "),
   };

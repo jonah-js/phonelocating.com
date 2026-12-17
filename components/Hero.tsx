@@ -265,12 +265,12 @@ export default function Hero() {
           </div>
 
           <h1 className="mt-3 sm:mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
-            Track Phone Number <span className="text-blue-600">Accurate to 2M</span>
+            Phone Number <span className="text-blue-600">Lookup Demo</span>
           </h1>
 
           <p className="mt-2.5 sm:mt-4 text-sm sm:text-base lg:text-lg leading-6 sm:leading-7 lg:leading-8 text-slate-600 max-w-2xl">
-            Locate precision coordinates, telecom carrier, connection type, and risk metrics in seconds. Powered by
-            orbital satellite triangulation and interactive 2M aerial optics.
+            Explore sample phone-number format, carrier, line-type, and regional fields. Results use demo data and do
+            not verify carrier records or identify a phone&apos;s live location.
           </p>
         </div>
 

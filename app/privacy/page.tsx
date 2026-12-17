@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, Database, Lock, Mail, ShieldCheck, UserCheck } from "lucide-react";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy | PhoneLocating",
-  description: "Official Privacy Policy for PhoneLocating. Compliant with GDPR, CCPA, and international data protection standards.",
-};
+export const metadata = createPageMetadata({
+  title: "Privacy Policy",
+  description: "Read how PhoneLocating handles personal information, phone number queries, and privacy requests.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (

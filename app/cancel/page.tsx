@@ -1,11 +1,13 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, ShieldAlert } from "lucide-react";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Payment Cancelled",
-  description: "The Stripe checkout session was cancelled.",
-};
+  description: "Your checkout was cancelled. No payment was completed.",
+  path: "/cancel",
+  noIndex: true,
+});
 
 export default function CancelPage() {
   return (

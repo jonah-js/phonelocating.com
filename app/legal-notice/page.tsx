@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { createPageMetadata } from "@/lib/seo";
 import { ArrowLeft, Building2, Globe, Mail, Scale, ShieldAlert } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Legal Notice & Impressum | PhoneLocating",
-  description: "Official Legal Notice, Provider Information, and Regulatory Disclosures for PhoneLocating.",
-};
+export const metadata = createPageMetadata({
+  title: "Legal Notice and Provider Information",
+  description: "Find PhoneLocating's legal notice, provider details, and regulatory disclosures.",
+  path: "/legal-notice",
+});
 
 export default function LegalNoticePage() {
   return (

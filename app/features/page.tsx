@@ -1,11 +1,13 @@
-import type { Metadata } from "next";
 import FeatureCard from "@/components/FeatureCard";
 import { features } from "@/lib/content";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Features",
-  description: "PhoneLocating report capabilities.",
-};
+export const metadata = createPageMetadata({
+  title: "Phone Number Lookup Features",
+  description:
+    "Explore phone number format checks, estimated carrier and line-type details, regional context, and report features.",
+  path: "/features",
+});
 
 export default function FeaturesPage() {
   return (

@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, CheckCircle2, Cookie, HardDrive, ShieldCheck, Trash2 } from "lucide-react";
+import { createPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Cookie & Storage Policy | PhoneLocating",
-  description: "Learn how PhoneLocating utilizes essential local storage and privacy-focused storage technologies.",
-};
+export const metadata = createPageMetadata({
+  title: "Cookie and Storage Policy",
+  description: "Review how PhoneLocating uses cookies, browser storage, and related technologies.",
+  path: "/cookies",
+});
 
 export default function CookiesPage() {
   return (

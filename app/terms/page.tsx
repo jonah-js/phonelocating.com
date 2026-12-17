@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { createPageMetadata } from "@/lib/seo";
 import { ArrowLeft, CheckCircle2, FileText, Gavel, ShieldCheck } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "Terms of Service | PhoneLocating",
-  description: "Official Terms of Service and End-User Agreement for PhoneLocating intelligence services.",
-};
+export const metadata = createPageMetadata({
+  title: "Terms of Service",
+  description: "Read the terms that apply when using the PhoneLocating website and services.",
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (
