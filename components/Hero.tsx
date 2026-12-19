@@ -265,7 +265,7 @@ export default function Hero() {
           </div>
 
           <h1 className="mt-3 sm:mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
-            Phone Number <span className="text-blue-600">Lookup Demo</span>
+            <span className="text-blue-600">free phone locating</span>
           </h1>
 
           <p className="mt-2.5 sm:mt-4 text-sm sm:text-base lg:text-lg leading-6 sm:leading-7 lg:leading-8 text-slate-600 max-w-2xl">

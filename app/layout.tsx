@@ -13,18 +13,18 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   ...createPageMetadata({
-    title: "Phone Number Lookup Demo",
+    title: "free phone locating",
     description:
       "Explore an illustrative phone-number lookup with sample format, carrier, line-type, and regional fields. Demo results do not verify carrier data or locate a device.",
     path: "/",
   }),
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Phone Number Lookup Demo",
-    template: "%s | PhoneLocating",
+    default: "free phone locating",
+    template: "%s | free phone locating",
   },
   openGraph: {
-    title: "Phone Number Lookup Demo",
+    title: "free phone locating",
     description:
       "Explore sample phone-number format, carrier, line-type, and regional fields. Demo results do not verify carrier data or locate a device.",
     type: "website",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Phone Number Lookup Demo",
+    title: "free phone locating",
     description:
       "Explore sample phone-number format, carrier, line-type, and regional fields. Demo results do not verify carrier data or locate a device.",
   },
